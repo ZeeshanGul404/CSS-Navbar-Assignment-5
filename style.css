@@ -1,0 +1,44 @@
+header {
+  width: 75%;
+  margin: 10px auto;
+  background-color: #f3f3f3;
+}
+
+.navbar {
+  height: 50px;
+  background-color: #333;
+
+  display: flex;
+  align-items: center;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 35px;
+
+  list-style: none;
+  margin: 0;
+  padding-left: 15px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.main-title {
+  font-size: 40px;
+
+  margin-left: 25px;
+  margin-top: 30px;
+  margin-bottom: 15px;
+}
+
+.sub-title {
+  font-size: 18px;
+  color: #666;
+
+  margin-left: 25px;
+  padding-bottom: 50px;
+}
